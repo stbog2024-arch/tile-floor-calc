@@ -62,7 +62,7 @@ export function SegButton({
   );
 }
 
-export function FieldLabel({ children, hint }: { children: ReactNode; hint?: string }) {
+export function FieldLabel({ children, hint }: { children: ReactNode; hint?: string | undefined }) {
   return (
     <span className="mb-1.5 flex items-center gap-1.5 font-mono text-[10px] tracking-[0.18em] text-muted-foreground uppercase">
       {children}
