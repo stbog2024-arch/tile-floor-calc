@@ -134,9 +134,7 @@ function Index() {
               </p>
             </div>
 
-            <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
-              <TileCalculator />
-            </div>
+            <TileCalculator />
           </div>
         </section>
 
