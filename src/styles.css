@@ -158,8 +158,8 @@
 @utility snap-grid {
   background-color: var(--background);
   background-image:
-    linear-gradient(oklch(0.23 0.008 60 / 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, oklch(0.23 0.008 60 / 0.05) 1px, transparent 1px);
+    linear-gradient(color-mix(in oklab, var(--foreground) 6%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in oklab, var(--foreground) 6%, transparent) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
