@@ -19,8 +19,9 @@
  */
 
 @theme inline {
-  --font-display: "Archivo", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display: "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
   --color-panel: var(--panel);
   --color-line: var(--line);
   --radius-sm: calc(var(--radius) - 4px);
