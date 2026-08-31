@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { TileCalculator } from "@/components/calc/TileCalculator";
+import tilesDark from "@/assets/tiles-dark.jpg";
 
 const TITLE = "Floor Tile Calculator — Tiles, Boxes, Adhesive & Grout";
 const DESCRIPTION =
