@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { TileCalculator } from "@/components/calc/TileCalculator";
+import tilesDark from "@/assets/tiles-dark.jpg";
 
 const TITLE = "Floor Tile Calculator — Tiles, Boxes, Adhesive & Grout";
 const DESCRIPTION =
@@ -118,8 +119,16 @@ function Index() {
       </header>
 
       <main>
-        <section className="snap-grid border-b border-line">
-          <div className="mx-auto max-w-6xl px-4 py-10 sm:py-14">
+        <section className="relative border-b border-line">
+          <img
+            src={tilesDark}
+            alt="Dark slate porcelain floor tiles laid in a grid"
+            width={1920}
+            height={1088}
+            className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40"
+          />
+          <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-background/70 via-background/85 to-background" />
+          <div className="relative mx-auto max-w-6xl px-4 py-10 sm:py-14">
             <div className="mb-8 max-w-2xl">
               <p className="mb-3 font-mono text-[10px] tracking-[0.24em] text-primary uppercase">
                 Free · no sign-up · instant
