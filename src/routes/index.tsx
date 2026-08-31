@@ -114,6 +114,9 @@ function Index() {
             <a href="#faq" className="hover:text-foreground">
               FAQ
             </a>
+            <Link to="/recommended-products" className="hover:text-foreground">
+              Recommended
+            </Link>
           </nav>
         </div>
       </header>
@@ -320,6 +323,9 @@ function Index() {
               <a href="#faq" className="hover:text-foreground">
                 FAQ
               </a>
+              <Link to="/recommended-products" className="hover:text-foreground">
+                Recommended
+              </Link>
             </nav>
           </div>
           <p className="mt-4 font-mono text-[10px] leading-relaxed text-muted-foreground">
