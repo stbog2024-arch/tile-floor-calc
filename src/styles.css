@@ -21,7 +21,7 @@
 @theme inline {
   --font-display: "Inter", system-ui, sans-serif;
   --font-sans: "Inter", system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-mono: "DM Sans", system-ui, sans-serif;
   --color-panel: var(--panel);
   --color-line: var(--line);
   --radius-sm: calc(var(--radius) - 4px);
