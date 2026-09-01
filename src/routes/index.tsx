@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { TileCalculator } from "@/components/calc/TileCalculator";
 import tilesDark from "@/assets/tiles-dark.jpg";
 
