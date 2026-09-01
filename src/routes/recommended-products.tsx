@@ -279,6 +279,9 @@ function RecommendedProducts() {
               <Link to="/recommended-products" className="hover:text-foreground">
                 Recommended
               </Link>
+              <Link to="/privacy-policy" className="hover:text-foreground">
+                Privacy
+              </Link>
             </nav>
           </div>
           <p className="mt-4 font-mono text-[10px] leading-relaxed text-muted-foreground">

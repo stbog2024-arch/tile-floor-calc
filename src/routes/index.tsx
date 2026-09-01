@@ -313,7 +313,7 @@ function Index() {
             <p className="font-display text-[14px] font-700 tracking-tight text-foreground">
               TileCalc — Floor Tile Calculator
             </p>
-            <nav className="flex gap-4 font-mono text-[10px] tracking-[0.16em] text-muted-foreground uppercase">
+            <nav className="flex flex-wrap gap-4 font-mono text-[10px] tracking-[0.16em] text-muted-foreground uppercase">
               <a href="#how-it-works" className="hover:text-foreground">
                 How it works
               </a>
@@ -325,6 +325,9 @@ function Index() {
               </a>
               <Link to="/recommended-products" className="hover:text-foreground">
                 Recommended
+              </Link>
+              <Link to="/privacy-policy" className="hover:text-foreground">
+                Privacy
               </Link>
             </nav>
           </div>
