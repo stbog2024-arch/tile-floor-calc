@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { TileCalculator } from "@/components/calc/TileCalculator";
+import { ProductCarousel } from "@/components/ProductCarousel";
 import tilesDark from "@/assets/tiles-dark.jpg";
 
 const TITLE = "Floor Tile Calculator — Tiles, Boxes, Adhesive & Grout";
@@ -286,6 +287,8 @@ function Index() {
             </div>
           </div>
         </section>
+
+        <ProductCarousel />
 
         <section id="faq" className="mx-auto max-w-6xl px-4 py-12">
           <SectionTitle index="04">Frequently asked questions</SectionTitle>
