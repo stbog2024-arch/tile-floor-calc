@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { PRODUCT_CATEGORIES, type Product } from "@/data/products";
 
@@ -13,6 +14,42 @@ function pickFeatured(): { product: Product; category: string }[] {
 
 export function ProductCarousel() {
   const featured = pickFeatured();
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [isHovered, setIsHovered] = useState(false);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setPrefersReducedMotion(mq.matches);
+    const onChange = () => setPrefersReducedMotion(mq.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track || isHovered || prefersReducedMotion) return;
+
+    let raf = 0;
+    let last = performance.now();
+    const speed = 48; // px per second
+
+    const tick = (now: number) => {
+      const dt = (now - last) / 1000;
+      last = now;
+      track.scrollLeft += speed * dt;
+
+      const max = track.scrollWidth - track.clientWidth;
+      if (max > 0 && track.scrollLeft >= max - 1) {
+        track.scrollLeft = 0;
+      }
+
+      raf = requestAnimationFrame(tick);
+    };
+
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [isHovered, prefersReducedMotion]);
 
   return (
     <section className="border-y border-line bg-panel/40">
