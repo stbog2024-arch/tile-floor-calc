@@ -4,8 +4,8 @@ import { PRODUCT_CATEGORIES, type Product } from "@/data/products";
 function pickFeatured(): { product: Product; category: string }[] {
   const picks: { product: Product; category: string }[] = [];
   for (const cat of PRODUCT_CATEGORIES) {
-    for (let i = 0; i < Math.min(2, cat.items.length); i++) {
-      picks.push({ product: cat.items[i], category: cat.name });
+    for (const product of cat.items.slice(0, 2)) {
+      picks.push({ product, category: cat.name });
     }
   }
   return picks.slice(0, 12);
