@@ -21,7 +21,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     "items": [
       {
         "asin": "B0894HPDK8",
-        "name": "QEP Handheld Tile Cutter for Ceramic Wall Tile up to 1/4&#34; Thick",
+        "name": "QEP Handheld Tile Cutter for Ceramic Wall Tile up to 1/4\" Thick",
         "image": "https://m.media-amazon.com/images/I/61oeDcUrQwL._SL400_.jpg",
         "url": "https://amzn.to/461YzIV"
       },
@@ -57,25 +57,25 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0FLCCKG6J",
-        "name": "Manual Tile Cutter with Tungsten Carbide Scoring Wheel | 35.4&#34; Precision T-Bar Cutter for…",
+        "name": "Manual Tile Cutter with Tungsten Carbide Scoring Wheel | 35.4\" Precision T-Bar Cutter for…",
         "image": "https://m.media-amazon.com/images/I/51p81tNvCnL._SL400_.jpg",
         "url": "https://amzn.to/4qOk3SU"
       },
       {
         "asin": "B0H83HVZVJ",
-        "name": "Upgraded 8.5 mm Thick Floor Cutter - 13&#34; Pro Multifunctional Vinyl Floor Cutter for LVP,…",
+        "name": "Upgraded 8.5 mm Thick Floor Cutter - 13\" Pro Multifunctional Vinyl Floor Cutter for LVP,…",
         "image": "https://m.media-amazon.com/images/I/71lEux4UHwL._SL400_.jpg",
         "url": "https://amzn.to/4i62ZWv"
       },
       {
         "asin": "B0DRP6G9HL",
-        "name": "NAACOO 13&#34; Heavy Laminate Floor Cutter with Wheel, 13MM Vinyl Plank Cutter",
+        "name": "NAACOO 13\" Heavy Laminate Floor Cutter with Wheel, 13MM Vinyl Plank Cutter",
         "image": "https://m.media-amazon.com/images/I/618JMy9yluL._SL400_.jpg",
         "url": "https://amzn.to/4iLKTcm"
       },
       {
         "asin": "B0FM2FDZ6H",
-        "name": "Glass Tile Nippers 7&#34; with an Allen Wrench",
+        "name": "Glass Tile Nippers 7\" with an Allen Wrench",
         "image": "https://m.media-amazon.com/images/I/619UZCnKeqL._SL400_.jpg",
         "url": "https://amzn.to/3TbwN9X"
       },
@@ -93,7 +93,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B007IASPW0",
-        "name": "QEP 10220Q 20&#34; Ceramic &amp; Porcelain Tile Cutter with 1/2&#34; Cutting Wheel",
+        "name": "QEP 10220Q 20\" Ceramic & Porcelain Tile Cutter with 1/2\" Cutting Wheel",
         "image": "https://m.media-amazon.com/images/I/51CWPrlHDPL._SL400_.jpg",
         "url": "https://amzn.to/4h4YXfS"
       },
@@ -117,7 +117,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0BQGST8L1",
-        "name": "Hardwood Flooring Jack, Quick Release Positioning Tool for Straighten &amp; Install Hardwood…",
+        "name": "Hardwood Flooring Jack, Quick Release Positioning Tool for Straighten & Install Hardwood…",
         "image": "https://m.media-amazon.com/images/I/51bj3-pnhGL._SL400_.jpg",
         "url": "https://amzn.to/4gvHQUl"
       },
@@ -141,37 +141,37 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0CTGYC62W",
-        "name": "Rizom Glass Cutting Tool, Glass Cutter 2-20MM, 8&#34; Tile Nippers, 8&#34; Glass Running…",
+        "name": "Rizom Glass Cutting Tool, Glass Cutter 2-20MM, 8\" Tile Nippers, 8\" Glass Running…",
         "image": "https://m.media-amazon.com/images/I/81X1rMqNYaL._SL400_.jpg",
         "url": "https://amzn.to/4gvHXzf"
       },
       {
         "asin": "B0GYQWRQ9V",
-        "name": "Electric Orbital Tile Cutter, 2300W Motor, 8000 RPM Grinder, 71&#34; Cutting Length, Wet &amp;…",
+        "name": "Electric Orbital Tile Cutter, 2300W Motor, 8000 RPM Grinder, 71\" Cutting Length, Wet &…",
         "image": "https://m.media-amazon.com/images/I/71NR1JuiaqL._SL400_.jpg",
         "url": "https://amzn.to/4qOn2e4"
       },
       {
         "asin": "B0GR8GWN49",
-        "name": "8.5mm Thick Floor Cutter with Extra Blade - 13&#34; Pro Vinyl Floor Cutter for Pro SPC, LVP,…",
+        "name": "8.5mm Thick Floor Cutter with Extra Blade - 13\" Pro Vinyl Floor Cutter for Pro SPC, LVP,…",
         "image": "https://m.media-amazon.com/images/I/71XZyUCI54L._SL400_.jpg",
         "url": "https://amzn.to/46BavBu"
       },
       {
         "asin": "B08JPK1WP1",
-        "name": "13&#34; Pro SPC, LVP, LVT, WPC, LSPC, VSPC, ABC, VCT, PVC and Rigid Core Vinyl Flooring Cutter…",
+        "name": "13\" Pro SPC, LVP, LVT, WPC, LSPC, VSPC, ABC, VCT, PVC and Rigid Core Vinyl Flooring Cutter…",
         "image": "https://m.media-amazon.com/images/I/81d6d5fYPQL._SL400_.jpg",
         "url": "https://amzn.to/4dfybPA"
       },
       {
         "asin": "B00004UDIC",
-        "name": "Dremel 562 Tile Cutting Bit, 1/8&#34;",
+        "name": "Dremel 562 Tile Cutting Bit, 1/8\"",
         "image": "https://m.media-amazon.com/images/I/71K1j9LbMqL._SL400_.jpg",
         "url": "https://amzn.to/4x1X5cM"
       },
       {
         "asin": "B01BW1OOTI",
-        "name": "Drilax 4-3/4&#34; Diamond Hole Saw | Tile Cutter for Porcelain, Ceramic &amp; Glass | Granite…",
+        "name": "Drilax 4-3/4\" Diamond Hole Saw | Tile Cutter for Porcelain, Ceramic & Glass | Granite…",
         "image": "https://m.media-amazon.com/images/I/71skg+QT1CL._SL400_.jpg",
         "url": "https://amzn.to/3T2o2yW"
       },
@@ -214,19 +214,19 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0FX35TCPC",
-        "name": "ALBO Tile Leveling System Set 1/16 inch - 400 PCS - Professional Floor &amp; Wall Spacer Kit…",
+        "name": "ALBO Tile Leveling System Set 1/16 inch - 400 PCS - Professional Floor & Wall Spacer Kit…",
         "image": "https://m.media-amazon.com/images/I/71LAbYGQjXL._SL400_.jpg",
         "url": "https://amzn.to/4cindIW"
       },
       {
         "asin": "B0CSFPYCFG",
-        "name": "Tile Leveling System Kit,300pcs Reusable 1/16&#34; Tile Leveler Spacers+1500pcs Cross-shaped…",
+        "name": "Tile Leveling System Kit,300pcs Reusable 1/16\" Tile Leveler Spacers+1500pcs Cross-shaped…",
         "image": "https://m.media-amazon.com/images/I/71YM4Lhp8UL._SL400_.jpg",
         "url": "https://amzn.to/4qOpYaA"
       },
       {
         "asin": "B0DCLHN9V4",
-        "name": "501 Pcs Tile Leveling System with 1/32&#34; (1mm) Tile Spacers, Tile Wedges and Tile Leveling…",
+        "name": "501 Pcs Tile Leveling System with 1/32\" (1mm) Tile Spacers, Tile Wedges and Tile Leveling…",
         "image": "https://m.media-amazon.com/images/I/71e-q8Ozm4L._SL400_.jpg",
         "url": "https://amzn.to/4qQJOlK"
       },
@@ -256,13 +256,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0CTCFN5ZM",
-        "name": "50pcs Tile Leveling System Reusable+200pcs Cross Tile Spacers 1/8&#34;+50pcs Replaceable Spare…",
+        "name": "50pcs Tile Leveling System Reusable+200pcs Cross Tile Spacers 1/8\"+50pcs Replaceable Spare…",
         "image": "https://m.media-amazon.com/images/I/71e8RUrVPYL._SL400_.jpg",
         "url": "https://amzn.to/4gu6J2N"
       },
       {
         "asin": "B0GS2QXLWD",
-        "name": "ALBO Tile Leveling System Set 1/32 inch - 400 PCS - Professional Floor &amp; Wall Spacer Kit…",
+        "name": "ALBO Tile Leveling System Set 1/32 inch - 400 PCS - Professional Floor & Wall Spacer Kit…",
         "image": "https://m.media-amazon.com/images/I/71JjN6a-oJL._SL400_.jpg",
         "url": "https://amzn.to/4ybZJgX"
       },
@@ -280,7 +280,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0DYP5L944",
-        "name": "QWORK Tile Leveling System Kit, 100 Pcs Reusable Levelers, Floor Leveling Compounds 1/8&#34;,…",
+        "name": "QWORK Tile Leveling System Kit, 100 Pcs Reusable Levelers, Floor Leveling Compounds 1/8\",…",
         "image": "https://m.media-amazon.com/images/I/61ADA8JyXeL._SL400_.jpg",
         "url": "https://amzn.to/4iGE63G"
       },
@@ -292,7 +292,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0DTTMTZRP",
-        "name": "DGSL 400PCS Tile Leveling System Tile Wedges for 1/8&#34;, 1/16&#34;, 1/32&#34; Spacers",
+        "name": "DGSL 400PCS Tile Leveling System Tile Wedges for 1/8\", 1/16\", 1/32\" Spacers",
         "image": "https://m.media-amazon.com/images/I/61tbXgNvbWL._SL400_.jpg",
         "url": "https://amzn.to/3V5Vg0U"
       },
@@ -310,7 +310,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0BHNLDV25",
-        "name": "300pcs 1/16&#34; Replacement Steel Needles for Flooring Wall Tile Leveling System, 1.5mm…",
+        "name": "300pcs 1/16\" Replacement Steel Needles for Flooring Wall Tile Leveling System, 1.5mm…",
         "image": "https://m.media-amazon.com/images/I/61xc6OsxXcL._SL400_.jpg",
         "url": "https://amzn.to/4yepIo3"
       },
@@ -322,7 +322,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B07F84FSGX",
-        "name": "Tipu 200-Pcs 1/8&#34;(3mm) Removable Tile Spacers, Reusable Cross Tile Spacer for Spacing of…",
+        "name": "Tipu 200-Pcs 1/8\"(3mm) Removable Tile Spacers, Reusable Cross Tile Spacer for Spacing of…",
         "image": "https://m.media-amazon.com/images/I/51o+dA4QWxL._SL400_.jpg",
         "url": "https://amzn.to/4gR32TU"
       },
@@ -334,19 +334,19 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0F2BWZWF6",
-        "name": "QEP 1/8&#34; Leave-in Hard-Style Tile Spacers (1,000 Pack)",
+        "name": "QEP 1/8\" Leave-in Hard-Style Tile Spacers (1,000 Pack)",
         "image": "https://m.media-amazon.com/images/I/71CXrEljRtL._SL400_.jpg",
         "url": "https://amzn.to/4qWPWZS"
       },
       {
         "asin": "B0F9DX4DQT",
-        "name": "DECKRKAT 7-Piece Dry Diamond Drill Bits &amp; Carbide Tile Drill Bit Set for…",
+        "name": "DECKRKAT 7-Piece Dry Diamond Drill Bits & Carbide Tile Drill Bit Set for…",
         "image": "https://m.media-amazon.com/images/I/710tZJtWn-L._SL400_.jpg",
         "url": "https://amzn.to/4h27joy"
       },
       {
         "asin": "B0D495F6W9",
-        "name": "Diamond Tile Hole Saw Kit 12pcs - Tile Drill Bits 1/4&#34; to 2-1/2&#34;",
+        "name": "Diamond Tile Hole Saw Kit 12pcs - Tile Drill Bits 1/4\" to 2-1/2\"",
         "image": "https://m.media-amazon.com/images/I/81bZnQ6WplL._SL400_.jpg",
         "url": "https://amzn.to/3UMnrlq"
       },
@@ -364,7 +364,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0F4TTWT1X",
-        "name": "QEP 3/16&#34; Wedge Tile Spacers (500 Pack)",
+        "name": "QEP 3/16\" Wedge Tile Spacers (500 Pack)",
         "image": "https://m.media-amazon.com/images/I/71Cg2WUO3ML._SL400_.jpg",
         "url": "https://amzn.to/3SEB9pY"
       }
@@ -377,13 +377,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     "items": [
       {
         "asin": "B0FCXL6LKQ",
-        "name": "À LA MAISON CEILINGS Instant Grab White Adhesive - Ceiling Tile Wall Panel &amp; Crown Molding…",
+        "name": "À LA MAISON CEILINGS Instant Grab White Adhesive - Ceiling Tile Wall Panel & Crown Molding…",
         "image": "https://m.media-amazon.com/images/I/61rDpGckBFL._SL400_.jpg",
         "url": "https://amzn.to/3UyOCA8"
       },
       {
         "asin": "B0H3HMHWDM",
-        "name": "400PCS Carpet Tile Adhesive Tabs 4&#34; x 4&#34;, Single-Sided Carpet Tile Connectors for…",
+        "name": "400PCS Carpet Tile Adhesive Tabs 4\" x 4\", Single-Sided Carpet Tile Connectors for…",
         "image": "https://m.media-amazon.com/images/I/819tOYv-hQL._SL400_.jpg",
         "url": "https://amzn.to/4xxcDpJ"
       },
@@ -407,13 +407,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0H5VZYMWY",
-        "name": "ROSEROSA Water-Based Bonding Adhesive Primer for LVT &amp; Vinyl Flooring - Superior High-Tack…",
+        "name": "ROSEROSA Water-Based Bonding Adhesive Primer for LVT & Vinyl Flooring - Superior High-Tack…",
         "image": "https://m.media-amazon.com/images/I/51f7LDVvBxL._SL400_.jpg",
         "url": "https://amzn.to/4x07F3K"
       },
       {
         "asin": "B0HCX5KTQL",
-        "name": "Stone Coat Countertops Bonding Primer &amp; Sealer + 25-Pack 8 oz Mixing Cups",
+        "name": "Stone Coat Countertops Bonding Primer & Sealer + 25-Pack 8 oz Mixing Cups",
         "image": "https://m.media-amazon.com/images/I/71KhodzycAL._SL400_.jpg",
         "url": "https://amzn.to/3ULRiuf"
       },
@@ -425,19 +425,19 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0D1W2NWW5",
-        "name": "COCONIX Tile &amp; Ceramic Repair Kit for Chips, Cracks, Stone, Marble &amp; Quartz",
+        "name": "COCONIX Tile & Ceramic Repair Kit for Chips, Cracks, Stone, Marble & Quartz",
         "image": "https://m.media-amazon.com/images/I/71W8RiPzJZL._SL400_.jpg",
         "url": "https://amzn.to/4y7W5oe"
       },
       {
         "asin": "B0GXK9Q3DQ",
-        "name": "Clear Waterproof Sealant for Bathroom, Roof &amp; Wall Leak Repair Coating",
+        "name": "Clear Waterproof Sealant for Bathroom, Roof & Wall Leak Repair Coating",
         "image": "https://m.media-amazon.com/images/I/61flMti2SdL._SL400_.jpg",
         "url": "https://amzn.to/4yeSWTQ"
       },
       {
         "asin": "B0DPH36882",
-        "name": "Carpet Tile Adhesive Connectors Carpet Square adhesives That Creates a Floating Floor 4&#34; x…",
+        "name": "Carpet Tile Adhesive Connectors Carpet Square adhesives That Creates a Floating Floor 4\" x…",
         "image": "https://m.media-amazon.com/images/I/71u4+CLIoML._SL400_.jpg",
         "url": "https://amzn.to/3SnTI1D"
       },
@@ -491,7 +491,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0GL1Z8XXH",
-        "name": "10pcs Peel and Stick Shower Tile Waterproof Marble Tiles Wall Panels 11.8&#34;X11.8&#34;…",
+        "name": "10pcs Peel and Stick Shower Tile Waterproof Marble Tiles Wall Panels 11.8\"X11.8\"…",
         "image": "https://m.media-amazon.com/images/I/61edqaVnAtL._SL400_.jpg",
         "url": "https://amzn.to/4x5W7Ml"
       },
@@ -570,13 +570,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0GMNNFTGX",
-        "name": "LISRUX Supreme Silicone Caulk for Kitchen &amp; Bathroom, White, 10 fl oz Cartridge, 24 Pack -…",
+        "name": "LISRUX Supreme Silicone Caulk for Kitchen & Bathroom, White, 10 fl oz Cartridge, 24 Pack -…",
         "image": "https://m.media-amazon.com/images/I/81KPO91NtJL._SL400_.jpg",
         "url": "https://amzn.to/4gwzrAa"
       },
       {
         "asin": "B000VX7HHK",
-        "name": "Miracle Sealants 511 Seal &amp; Enhance Premium Enhancing Sealer for Stone &amp; Tile, Pint",
+        "name": "Miracle Sealants 511 Seal & Enhance Premium Enhancing Sealer for Stone & Tile, Pint",
         "image": "https://m.media-amazon.com/images/I/81Px7NdLl5L._SL400_.jpg",
         "url": "https://amzn.to/4qL2xit"
       },
@@ -600,13 +600,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0DB6YJR9K",
-        "name": "Goopreen 3 in 1 Silicone Caulking Tool Kit, Caulk Remover Tool&amp;Caulk Tool",
+        "name": "Goopreen 3 in 1 Silicone Caulking Tool Kit, Caulk Remover Tool&Caulk Tool",
         "image": "https://m.media-amazon.com/images/I/61p-p7dgwaL._SL400_.jpg",
         "url": "https://amzn.to/4ydn6GT"
       },
       {
         "asin": "B0FHC7655M",
-        "name": "2 PCS Professional Caulk Remover Tool – Heat-Treated Caulking Tool with 90° Sharp Blade &amp;…",
+        "name": "2 PCS Professional Caulk Remover Tool – Heat-Treated Caulking Tool with 90° Sharp Blade &…",
         "image": "https://m.media-amazon.com/images/I/71DynDxCJAL._SL400_.jpg",
         "url": "https://amzn.to/4iG6dA6"
       },
@@ -630,13 +630,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0F3JCL7DZ",
-        "name": "Landscape Mulch &amp; Rock Glue, 64oz Concentrated Pea Gravel Stabilizer Binder",
+        "name": "Landscape Mulch & Rock Glue, 64oz Concentrated Pea Gravel Stabilizer Binder",
         "image": "https://m.media-amazon.com/images/I/81ScTVjaHhL._SL400_.jpg",
         "url": "https://amzn.to/4xwGRZX"
       },
       {
         "asin": "B0GX66T77F",
-        "name": "Preciva 6-in-1 Stainless Caulk Tool w/ 5 Pads, Hook &amp; 4 Blades",
+        "name": "Preciva 6-in-1 Stainless Caulk Tool w/ 5 Pads, Hook & 4 Blades",
         "image": "https://m.media-amazon.com/images/I/71AFl0Yu6AL._SL400_.jpg",
         "url": "https://amzn.to/4guz8Wq"
       },
@@ -648,13 +648,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0H1SQSJBD",
-        "name": "Think Crucial 8-Use Tile, Grout &amp; Caulk Cleaner Concentrate, Bleach Free, Citric Acid, 8…",
+        "name": "Think Crucial 8-Use Tile, Grout & Caulk Cleaner Concentrate, Bleach Free, Citric Acid, 8…",
         "image": "https://m.media-amazon.com/images/I/6175t6OZzgL._SL400_.jpg",
         "url": "https://amzn.to/4h5uwGk"
       },
       {
         "asin": "B0FCSFRMS6",
-        "name": "Caulk Tool Kit - 12-Piece Plastic Silicone Caulking Tools for Tile Sealing &amp; Grouting…",
+        "name": "Caulk Tool Kit - 12-Piece Plastic Silicone Caulking Tools for Tile Sealing & Grouting…",
         "image": "https://m.media-amazon.com/images/I/61fokCHYibL._SL400_.jpg",
         "url": "https://amzn.to/4gxU3bi"
       },
@@ -666,7 +666,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0FY6876KX",
-        "name": "Brown Silicone Caulk, Flexible &amp; Waterproof Caulking, Easy Squeeze",
+        "name": "Brown Silicone Caulk, Flexible & Waterproof Caulking, Easy Squeeze",
         "image": "https://m.media-amazon.com/images/I/714vopozk6L._SL400_.jpg",
         "url": "https://amzn.to/4d8s7Z5"
       },
@@ -696,13 +696,13 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B00FK8SX2Y",
-        "name": "QEP 7-1/2&#34; x 5-1/2&#34; Extra Large Grouting, Cleaning and Washing Sponge (3-Pack)",
+        "name": "QEP 7-1/2\" x 5-1/2\" Extra Large Grouting, Cleaning and Washing Sponge (3-Pack)",
         "image": "https://m.media-amazon.com/images/I/71vTcephs2L._SL400_.jpg",
         "url": "https://amzn.to/4iG7wiu"
       },
       {
         "asin": "B0CBL38C6H",
-        "name": "KLRStec Silicone Caulking Tool Kit, 4 in 1 Caulk Remover Tool &amp; Scraper",
+        "name": "KLRStec Silicone Caulking Tool Kit, 4 in 1 Caulk Remover Tool & Scraper",
         "image": "https://m.media-amazon.com/images/I/81andfUYVPL._SL400_.jpg",
         "url": "https://amzn.to/4iGOZCA"
       }
@@ -721,7 +721,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0G2596W6L",
-        "name": "Tile Tools Square-Notched Trowel Set,3 PCS Grout &amp; Margin Trowel",
+        "name": "Tile Tools Square-Notched Trowel Set,3 PCS Grout & Margin Trowel",
         "image": "https://m.media-amazon.com/images/I/711ygNtCOGL._SL400_.jpg",
         "url": "https://amzn.to/3SMF4Ro"
       },
@@ -733,7 +733,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0GXBLR67Q",
-        "name": "6PCS V-Notch Tile Trowel Set, Grout Float, 2 Sponges &amp; Grout Saw",
+        "name": "6PCS V-Notch Tile Trowel Set, Grout Float, 2 Sponges & Grout Saw",
         "image": "https://m.media-amazon.com/images/I/711y9waABcL._SL400_.jpg",
         "url": "https://amzn.to/4xxpoka"
       },
@@ -799,7 +799,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0H3F1KFY7",
-        "name": "Floor Gap Fixer Tool Kit with Mallet, Grout Knife &amp; Sticky Pads",
+        "name": "Floor Gap Fixer Tool Kit with Mallet, Grout Knife & Sticky Pads",
         "image": "https://m.media-amazon.com/images/I/614BjTWexPL._SL400_.jpg",
         "url": "https://amzn.to/4zOkyk7"
       },
@@ -896,7 +896,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B00IMPOFR4",
-        "name": "RUBI Tile Beating Block 16&#34; x 6&#34; – Professional Tile Leveling Tool with…",
+        "name": "RUBI Tile Beating Block 16\" x 6\" – Professional Tile Leveling Tool with…",
         "image": "https://m.media-amazon.com/images/I/41zC+70XJeL._SL400_.jpg",
         "url": "https://amzn.to/4gRgdUS"
       },
@@ -908,7 +908,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B0GYSF9L2Q",
-        "name": "Vacmaster Cordless Wet Dry Vacuum &amp; Mop, Self-Cleaning Hard Floor Cleaner",
+        "name": "Vacmaster Cordless Wet Dry Vacuum & Mop, Self-Cleaning Hard Floor Cleaner",
         "image": "https://m.media-amazon.com/images/I/618kcAP4KLL._SL400_.jpg",
         "url": "https://amzn.to/4y5DfxW"
       },
@@ -920,7 +920,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
       },
       {
         "asin": "B00KHIJID0",
-        "name": "ALLWAY GCR Grout &amp; Caulk Removal Tool",
+        "name": "ALLWAY GCR Grout & Caulk Removal Tool",
         "image": "https://m.media-amazon.com/images/I/61XluSZUgdL._SL400_.jpg",
         "url": "https://amzn.to/3Usfzpb"
       },
