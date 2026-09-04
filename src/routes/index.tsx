@@ -155,6 +155,8 @@ function Index() {
           <AdSlot label="Ad space — leaderboard" />
         </div>
 
+        <ProductCarousel />
+
         <section id="how-it-works" className="border-y border-line bg-panel/40">
           <div className="mx-auto max-w-6xl px-4 py-12">
             <SectionTitle index="01">How the calculator works</SectionTitle>
@@ -287,8 +289,6 @@ function Index() {
             </div>
           </div>
         </section>
-
-        <ProductCarousel />
 
         <section id="faq" className="mx-auto max-w-6xl px-4 py-12">
           <SectionTitle index="04">Frequently asked questions</SectionTitle>
