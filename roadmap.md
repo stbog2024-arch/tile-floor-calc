@@ -1,0 +1,2 @@
+- [ ] Print Results -> downloadable PDF (project, rooms, tile size, quantities, cost)
+- [ ] Add uploaded Amazon affiliate products (with images) to Recommended Products page

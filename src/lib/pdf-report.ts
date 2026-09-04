@@ -193,5 +193,14 @@ export async function generateEstimatePdf(input: ReportInput): Promise<void> {
   );
   doc.text(note, left, y);
 
-  doc.save(`${slug(projectName)}-tile-estimate.pdf`);
+  const blob = doc.output("blob") as Blob;
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `${slug(projectName)}-tile-estimate.pdf`;
+  a.rel = "noopener";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
 }

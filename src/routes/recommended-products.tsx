@@ -1,143 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PRODUCT_CATEGORIES } from "@/data/products";
 
 const TITLE = "Recommended Tile Tools & Materials — TileCalc";
 const DESCRIPTION =
-  "Curated tools, adhesives, grouts and tiling accessories for homeowners, contractors and tile installers. Hand-picked recommendations with affiliate transparency.";
+  "Curated tile cutters, levelling systems, adhesives, grouts and safety gear for homeowners, contractors and tile installers. Hand-picked picks with affiliate transparency.";
 
-const CATEGORIES = [
-  {
-    id: "cutting",
-    name: "Cutting & Shaping",
-    summary: "Clean, accurate cuts save waste and speed up installation.",
-    items: [
-      {
-        name: "Manual Tile Cutter (600 mm)",
-        why: "Best for straight cuts on ceramic and porcelain up to 60 cm.",
-        lookFor: "Tungsten carbide scoring wheel, adjustable guide, ball-bearing slides.",
-      },
-      {
-        name: "Wet Tile Saw",
-        why: "Essential for large-format tiles, mitres and natural stone.",
-        lookFor: "Diamond blade, water cooling tray, 45° mitre fence.",
-      },
-      {
-        name: "Tile Nippers & Files",
-        why: "Small notches, curves and edge smoothing after cutting.",
-        lookFor: "Tungsten-carbide jaws and flat diamond file.",
-      },
-    ],
-  },
-  {
-    id: "setting",
-    name: "Setting & Alignment",
-    summary: "The right spacers and levelling system keep grout lines consistent and lippage low.",
-    items: [
-      {
-        name: "Tile Spacer Combo Pack",
-        why: "2 mm, 3 mm and 5 mm widths cover most porcelain and natural-stone joints.",
-        lookFor: "Reusable cross spacers and horseshoe shims.",
-      },
-      {
-        name: "Tile Levelling System",
-        why: "Prevents lippage on large-format and rectified tiles.",
-        lookFor: "Clips + wedges, 100-piece starter kit, break-off tabs.",
-      },
-      {
-        name: "Laser Level",
-        why: "Projects straight reference lines across floors and walls.",
-        lookFor: "Self-levelling, cross-line mode, wall mount included.",
-      },
-    ],
-  },
-  {
-    id: "adhesives",
-    name: "Adhesives & Primers",
-    summary: "Match the adhesive to the substrate, tile size and location.",
-    items: [
-      {
-        name: "Flexible Cement-Based Adhesive (20 kg)",
-        why: "Good for concrete, screed and timber floors with some movement.",
-        lookFor: "C2 classification, polymer modified, 4 m² coverage per bag.",
-      },
-      {
-        name: "Large-Format Tile Adhesive",
-        why: "Thicker bed, better hold for 60 × 120 cm and bigger tiles.",
-        lookFor: "C2TE or S1 classification, extended open time.",
-      },
-      {
-        name: "Tiling Primer",
-        why: "Seals dusty or porous substrates so adhesive bonds properly.",
-        lookFor: "Dilutable, rapid-drying, suitable for floors and walls.",
-      },
-    ],
-  },
-  {
-    id: "grout",
-    name: "Grout & Sealants",
-    summary: "Choose grout colour and type for the joint width and wet-area exposure.",
-    items: [
-      {
-        name: "Flexible Wall & Floor Grout (5 kg)",
-        why: "Standard cement grout for 2–6 mm joints in dry and wet areas.",
-        lookFor: "Anti-mould additive, colour-matched to tile.",
-      },
-      {
-        name: "Epoxy Grout",
-        why: "Stain-proof and ideal for kitchens, bathrooms and high-traffic floors.",
-        lookFor: "Two-part kit, long working time, matching silicone.",
-      },
-      {
-        name: "Tile Silicone Sealant",
-        why: "Flexible seal for perimeters, movement joints and wet rooms.",
-        lookFor: "Mould-resistant, colour-matched, floor/wall grade.",
-      },
-    ],
-  },
-  {
-    id: "tools",
-    name: "Hand Tools & Safety",
-    summary: "Comfort and safety gear make a long tiling day far easier.",
-    items: [
-      {
-        name: "Notched Trowel Set",
-        why: "Different notch sizes control adhesive bed thickness.",
-        lookFor: "6 mm, 8 mm and 12 mm square-notched trowels.",
-      },
-      {
-        name: "Rubber Grout Float",
-        why: "Presses grout fully into joints without scratching tile faces.",
-        lookFor: "Dense rubber base, comfortable grip.",
-      },
-      {
-        name: "Knee Pads & Dust Mask",
-        why: "Flooring work is hard on knees and lungs; protect both.",
-        lookFor: "Gel-cushioned knee pads and FFP2-rated masks.",
-      },
-    ],
-  },
-  {
-    id: "prep",
-    name: "Surface Prep",
-    summary: "A flat, clean substrate is half the battle for a lasting tile floor.",
-    items: [
-      {
-        name: "Self-Levelling Compound",
-        why: "Corrects uneven floors before large-format tiling.",
-        lookFor: "Fast-drying, 2–10 mm pour depth, compatible with primer.",
-      },
-      {
-        name: "Tile Backer Board",
-        why: "Stable, waterproof base for wet-area floors and walls.",
-        lookFor: "6 mm or 12 mm thickness, cement-coated face.",
-      },
-      {
-        name: "Dust-Free Vacuum",
-        why: "Removes cutting slurry and keeps adhesive surfaces clean.",
-        lookFor: "Wet/dry capability, HEPA filter, long hose.",
-      },
-    ],
-  },
-];
+const CATEGORIES = PRODUCT_CATEGORIES;
+
 
 export const Route = createFileRoute("/recommended-products")({
   head: () => ({
@@ -214,38 +83,60 @@ function RecommendedProducts() {
           <AdSlot label="Ad space — leaderboard" />
         </div>
 
-        <section className="mx-auto max-w-6xl px-4 py-10">
-          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+        <nav className="mx-auto max-w-6xl px-4 pb-2">
+          <ul className="flex flex-wrap gap-2">
             {CATEGORIES.map((cat) => (
-              <article
-                key={cat.id}
-                className="flex flex-col rounded-[10px] bg-card p-5 ring-1 ring-line"
-              >
-                <h2 className="font-display text-[20px] font-700 tracking-tight text-foreground">
+              <li key={cat.id}>
+                <a
+                  href={`#${cat.id}`}
+                  className="inline-block rounded-full bg-panel px-3 py-1.5 font-mono text-[10px] tracking-[0.14em] text-muted-foreground uppercase ring-1 ring-line hover:text-foreground hover:ring-primary/50"
+                >
                   {cat.name}
-                </h2>
-                <p className="mt-2 font-mono text-[11px] leading-relaxed text-muted-foreground">
-                  {cat.summary}
-                </p>
-                <ul className="mt-4 flex flex-col gap-4">
-                  {cat.items.map((item) => (
-                    <li key={item.name} className="border-t border-line/60 pt-3 first:border-t-0 first:pt-0">
-                      <h3 className="font-display text-[15px] font-600 tracking-tight text-foreground">
-                        {item.name}
-                      </h3>
-                      <p className="mt-1 font-mono text-[11px] leading-relaxed text-muted-foreground">
-                        {item.why}
-                      </p>
-                      <p className="mt-1.5 font-mono text-[10px] leading-relaxed text-primary/90">
-                        Look for: {item.lookFor}
-                      </p>
-                    </li>
-                  ))}
-                </ul>
-              </article>
+                </a>
+              </li>
             ))}
-          </div>
-        </section>
+          </ul>
+        </nav>
+
+        {CATEGORIES.map((cat) => (
+          <section key={cat.id} id={cat.id} className="mx-auto max-w-6xl scroll-mt-20 px-4 py-8">
+            <h2 className="font-display text-[24px] font-700 tracking-tight text-foreground">
+              {cat.name}
+            </h2>
+            <p className="mt-1.5 font-mono text-[11px] leading-relaxed text-muted-foreground">
+              {cat.summary} · {cat.items.length} picks
+            </p>
+            <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {cat.items.map((item) => (
+                <li key={item.asin}>
+                  <a
+                    href={item.url}
+                    target="_blank"
+                    rel="nofollow sponsored noopener noreferrer"
+                    className="group flex h-full flex-col rounded-[10px] bg-card p-3 ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-primary/50"
+                  >
+                    <div className="grid h-[150px] place-items-center overflow-hidden rounded-[8px] bg-panel">
+                      <img
+                        src={item.image}
+                        alt={item.name}
+                        loading="lazy"
+                        width={250}
+                        height={250}
+                        className="max-h-[140px] w-auto object-contain mix-blend-normal transition-transform group-hover:scale-[1.03]"
+                      />
+                    </div>
+                    <h3 className="mt-3 font-display text-[13px] leading-snug font-600 tracking-tight text-foreground">
+                      {item.name}
+                    </h3>
+                    <span className="mt-auto pt-3 font-mono text-[10px] tracking-[0.14em] text-primary uppercase">
+                      View on Amazon →
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
 
         <section className="mx-auto max-w-6xl px-4 pb-12">
           <div className="rounded-[10px] bg-panel/40 p-5 ring-1 ring-line">
