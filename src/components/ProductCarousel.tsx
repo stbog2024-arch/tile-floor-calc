@@ -70,7 +70,12 @@ export function ProductCarousel() {
         </div>
 
         <div className="relative">
-          <div className="scrollbar-hide -mx-4 flex gap-4 overflow-x-auto px-4 pb-2 snap-x scroll-smooth">
+          <div
+            ref={trackRef}
+            onMouseEnter={() => setIsHovered(true)}
+            onMouseLeave={() => setIsHovered(false)}
+            className="scrollbar-hide -mx-4 flex gap-4 overflow-x-auto px-4 pb-2 snap-x scroll-smooth"
+          >
             {featured.map(({ product, category }) => (
               <a
                 key={product.asin}
