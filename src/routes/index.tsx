@@ -290,8 +290,6 @@ function Index() {
           </div>
         </section>
 
-        <ProductCarousel />
-
         <section id="faq" className="mx-auto max-w-6xl px-4 py-12">
           <SectionTitle index="04">Frequently asked questions</SectionTitle>
           <div className="divide-y divide-line rounded-[10px] bg-card ring-1 ring-line">
