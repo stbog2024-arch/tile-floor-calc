@@ -1,10 +1,13 @@
 import { useState } from "react";
+import { generateEstimatePdf } from "@/lib/pdf-report";
 import {
   formatCurrency,
   formatNumber,
   type CalcMode,
   type ProjectResult,
+  type Room,
   type TileSpec,
+  type Wall,
 } from "@/lib/tile-calc";
 
 function Row({
@@ -51,6 +54,8 @@ export function ResultsPanel({
   currency,
   customSymbol,
   projectName,
+  rooms,
+  walls,
   calculated,
   onNew,
 }: {
@@ -61,10 +66,13 @@ export function ResultsPanel({
   currency: string;
   customSymbol: string;
   projectName: string;
+  rooms: Room[];
+  walls: Wall[];
   calculated: boolean;
   onNew: () => void;
 }) {
   const [copied, setCopied] = useState<string | null>(null);
+  const [pdfState, setPdfState] = useState<"idle" | "working" | "error">("idle");
   const money = (n: number) => formatCurrency(n, currency, customSymbol);
 
   const summaryText = [
@@ -78,6 +86,27 @@ export function ResultsPanel({
   ]
     .filter(Boolean)
     .join("\n");
+
+  async function downloadPdf() {
+    setPdfState("working");
+    try {
+      await generateEstimatePdf({
+        projectName,
+        mode,
+        rooms,
+        walls,
+        tile,
+        wallTile,
+        result,
+        currency,
+        customSymbol,
+      });
+      setPdfState("idle");
+    } catch {
+      setPdfState("error");
+      setTimeout(() => setPdfState("idle"), 2500);
+    }
+  }
 
   async function copy(text: string, key: string) {
     try {
@@ -233,10 +262,15 @@ export function ResultsPanel({
         <div className="mt-4 grid grid-cols-2 gap-2 print:hidden">
           <button
             type="button"
-            onClick={() => window.print()}
-            className="rounded-[8px] bg-background px-3 py-2.5 font-mono text-[10px] tracking-[0.14em] text-foreground/70 uppercase ring-1 ring-line hover:ring-primary/50"
+            onClick={downloadPdf}
+            disabled={pdfState === "working"}
+            className="rounded-[8px] bg-background px-3 py-2.5 font-mono text-[10px] tracking-[0.14em] text-foreground/70 uppercase ring-1 ring-line hover:ring-primary/50 disabled:opacity-60"
           >
-            Print / PDF
+            {pdfState === "working"
+              ? "Preparing…"
+              : pdfState === "error"
+                ? "PDF failed"
+                : "Download PDF"}
           </button>
           <button
             type="button"

@@ -643,6 +643,8 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
         currency={currency}
         customSymbol={customCurrency}
         projectName={projectName}
+        rooms={rooms}
+        walls={walls}
         calculated={calculated}
         onNew={reset}
       />
