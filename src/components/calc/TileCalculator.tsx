@@ -135,6 +135,10 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
           }}
         >
           <div className="mb-5">
+            <TextField label="Project name" value={projectName} onChange={setProjectName} />
+          </div>
+
+          <div className="mb-5">
             <FieldLabel>Project mode</FieldLabel>
             <SegGroup cols={3}>
               {MODES.map((m) => (
@@ -610,9 +614,6 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
                   hint="Screed, trims, spacers, delivery."
                   onChange={(n) => setCost({ ...cost, otherCosts: n })}
                 />
-              </div>
-              <div className="mt-3">
-                <TextField label="Project name" value={projectName} onChange={setProjectName} />
               </div>
             </Collapsible>
           </div>
