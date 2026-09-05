@@ -135,6 +135,10 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
           }}
         >
           <div className="mb-5">
+            <TextField label="Project name" value={projectName} onChange={setProjectName} />
+          </div>
+
+          <div className="mb-5">
             <FieldLabel>Project mode</FieldLabel>
             <SegGroup cols={3}>
               {MODES.map((m) => (
