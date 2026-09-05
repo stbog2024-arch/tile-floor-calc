@@ -74,7 +74,7 @@ export function ProductCarousel() {
             ref={trackRef}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
-            className="scrollbar-hide -mx-4 flex gap-4 overflow-x-auto px-4 pb-2 snap-x scroll-smooth"
+            className="scrollbar-hide -mx-4 flex gap-4 overflow-x-auto px-4 pb-2"
           >
             {featured.map(({ product, category }) => (
               <a
