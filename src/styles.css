@@ -193,6 +193,34 @@
   }
 }
 
+@keyframes product-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.product-marquee-track {
+  animation: product-marquee 52s linear infinite;
+  will-change: transform;
+}
+
+.product-marquee:hover .product-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-marquee {
+    overflow-x: auto;
+  }
+
+  .product-marquee-track {
+    animation: none;
+  }
+}
+
 @utility animate-rise {
   animation: rise 0.55s cubic-bezier(0.32, 0.72, 0, 1) both;
 }
