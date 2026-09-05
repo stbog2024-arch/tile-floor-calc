@@ -82,7 +82,7 @@ export function ProductCarousel() {
                 href={product.url}
                 target="_blank"
                 rel="nofollow sponsored noopener noreferrer"
-                className="group flex w-[170px] shrink-0 snap-start flex-col rounded-[10px] bg-card p-3 ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-primary/50 sm:w-[200px]"
+                className="group flex w-[170px] shrink-0 flex-col rounded-[10px] bg-card p-3 ring-1 ring-line transition hover:-translate-y-0.5 hover:ring-primary/50 sm:w-[200px]"
               >
                 <div className="grid h-[130px] place-items-center overflow-hidden rounded-[8px] bg-panel">
                   <img
