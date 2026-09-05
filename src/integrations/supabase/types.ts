@@ -14,7 +14,54 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      saved_estimates: {
+        Row: {
+          boxes_required: number
+          created_at: string
+          currency: string
+          custom_symbol: string
+          id: string
+          mode: string
+          project_name: string
+          snapshot: Json
+          tiles_to_buy: number
+          total_area: number
+          total_cost: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          boxes_required?: number
+          created_at?: string
+          currency?: string
+          custom_symbol?: string
+          id?: string
+          mode?: string
+          project_name?: string
+          snapshot?: Json
+          tiles_to_buy?: number
+          total_area?: number
+          total_cost?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          boxes_required?: number
+          created_at?: string
+          currency?: string
+          custom_symbol?: string
+          id?: string
+          mode?: string
+          project_name?: string
+          snapshot?: Json
+          tiles_to_buy?: number
+          total_area?: number
+          total_cost?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
