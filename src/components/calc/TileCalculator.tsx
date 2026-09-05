@@ -615,9 +615,6 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
                   onChange={(n) => setCost({ ...cost, otherCosts: n })}
                 />
               </div>
-              <div className="mt-3">
-                <TextField label="Project name" value={projectName} onChange={setProjectName} />
-              </div>
             </Collapsible>
           </div>
 
