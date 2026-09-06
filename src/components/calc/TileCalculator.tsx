@@ -1,4 +1,7 @@
-import { useMemo, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useServerFn } from "@tanstack/react-start";
+import { getEstimate } from "@/lib/estimates.functions";
+import { isEstimateSnapshot, type EstimateSnapshot } from "@/lib/estimate-snapshot";
 import {
   CURRENCIES,
   LAYOUTS,
@@ -42,7 +45,13 @@ const MODES: { value: CalcMode; label: string }[] = [
 
 const WASTE_OPTIONS = [5, 10, 15, 20];
 
-export function TileCalculator({ hero }: { hero?: ReactNode }) {
+export function TileCalculator({
+  hero,
+  loadProjectId,
+}: {
+  hero?: ReactNode;
+  loadProjectId?: string;
+}) {
   const [projectName, setProjectName] = useState("My tiling project");
   const [mode, setMode] = useState<CalcMode>("floor");
   const [unit, setUnit] = useState<LengthUnit>("m");
@@ -81,6 +90,65 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
       }),
     [mode, rooms, walls, tile, wallTile, waste, wallWaste, box, adhesive, grout, cost],
   );
+
+  const snapshot: EstimateSnapshot = {
+    projectName,
+    mode,
+    unit,
+    rooms,
+    walls,
+    tile,
+    wallTile,
+    layout,
+    waste,
+    wallWaste,
+    box,
+    adhesive,
+    grout,
+    cost,
+    currency,
+    customCurrency,
+  };
+
+  function applySnapshot(s: EstimateSnapshot) {
+    setProjectName(s.projectName ?? "Saved project");
+    setMode(s.mode ?? "floor");
+    setUnit(s.unit ?? "m");
+    setRooms(s.rooms ?? []);
+    setWalls(s.walls ?? []);
+    setTile(s.tile);
+    setWallTile(s.wallTile);
+    setLayout(s.layout ?? "straight");
+    setWaste(s.waste ?? 10);
+    setWallWaste(s.wallWaste ?? 10);
+    setCustomWaste(true);
+    setBox(s.box);
+    setAdhesive(s.adhesive);
+    setGrout(s.grout);
+    setCost(s.cost);
+    setCurrency(s.currency ?? "USD");
+    setCustomCurrency(s.customCurrency ?? "");
+    setCalculated(true);
+  }
+
+  const fetchEstimate = useServerFn(getEstimate);
+  useEffect(() => {
+    if (!loadProjectId) return;
+    let cancelled = false;
+    void (async () => {
+      try {
+        const row = await fetchEstimate({ data: { id: loadProjectId } });
+        if (!cancelled && row && isEstimateSnapshot(row.snapshot)) applySnapshot(row.snapshot);
+      } catch {
+        /* not signed in or not found — keep the current session */
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [loadProjectId]);
+
 
   function updateRoom(id: string, patch: Partial<Room>) {
     setRooms((prev) => prev.map((r) => (r.id === id ? { ...r, ...patch } : r)));
@@ -648,6 +716,7 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
         walls={walls}
         calculated={calculated}
         onNew={reset}
+        snapshot={snapshot}
       />
     </div>
   );

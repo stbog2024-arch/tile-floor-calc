@@ -10,12 +10,24 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/route'
+import { Route as AuthRouteImport } from './routes/auth'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RecommendedProductsRouteImport } from './routes/recommended-products'
+import { Route as AuthenticatedSavedProjectsRouteImport } from './routes/_authenticated/saved-projects'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedRouteRoute = AuthenticatedRouteRouteImport.update({
+  id: '/_authenticated',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthRoute = AuthRouteImport.update({
+  id: '/auth',
+  path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
@@ -28,33 +40,65 @@ const RecommendedProductsRoute = RecommendedProductsRouteImport.update({
   path: '/recommended-products',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AuthenticatedSavedProjectsRoute =
+  AuthenticatedSavedProjectsRouteImport.update({
+    id: '/saved-projects',
+    path: '/saved-projects',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/recommended-products': typeof RecommendedProductsRoute
+  '/saved-projects': typeof AuthenticatedSavedProjectsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/auth': typeof AuthRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/recommended-products': typeof RecommendedProductsRoute
+  '/saved-projects': typeof AuthenticatedSavedProjectsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/_authenticated': typeof AuthenticatedRouteRouteWithChildren
+  '/auth': typeof AuthRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/recommended-products': typeof RecommendedProductsRoute
+  '/_authenticated/saved-projects': typeof AuthenticatedSavedProjectsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/privacy-policy' | '/recommended-products'
+  fullPaths:
+    | '/'
+    | '/auth'
+    | '/privacy-policy'
+    | '/recommended-products'
+    | '/saved-projects'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/privacy-policy' | '/recommended-products'
-  id: '__root__' | '/' | '/privacy-policy' | '/recommended-products'
+  to:
+    | '/'
+    | '/auth'
+    | '/privacy-policy'
+    | '/recommended-products'
+    | '/saved-projects'
+  id:
+    | '__root__'
+    | '/'
+    | '/_authenticated'
+    | '/auth'
+    | '/privacy-policy'
+    | '/recommended-products'
+    | '/_authenticated/saved-projects'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AuthenticatedRouteRoute: typeof AuthenticatedRouteRouteWithChildren
+  AuthRoute: typeof AuthRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RecommendedProductsRoute: typeof RecommendedProductsRoute
 }
@@ -66,6 +110,20 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof AuthenticatedRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy-policy': {
@@ -82,11 +140,31 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RecommendedProductsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/_authenticated/saved-projects': {
+      id: '/_authenticated/saved-projects'
+      path: '/saved-projects'
+      fullPath: '/saved-projects'
+      preLoaderRoute: typeof AuthenticatedSavedProjectsRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
   }
 }
 
+interface AuthenticatedRouteRouteChildren {
+  AuthenticatedSavedProjectsRoute: typeof AuthenticatedSavedProjectsRoute
+}
+
+const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
+  AuthenticatedSavedProjectsRoute: AuthenticatedSavedProjectsRoute,
+}
+
+const AuthenticatedRouteRouteWithChildren =
+  AuthenticatedRouteRoute._addFileChildren(AuthenticatedRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AuthenticatedRouteRoute: AuthenticatedRouteRouteWithChildren,
+  AuthRoute: AuthRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RecommendedProductsRoute: RecommendedProductsRoute,
 }
