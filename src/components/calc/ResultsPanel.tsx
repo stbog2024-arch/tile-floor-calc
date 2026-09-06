@@ -1,5 +1,10 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useNavigate } from "@tanstack/react-router";
+import { useServerFn } from "@tanstack/react-start";
 import { generateEstimatePdf } from "@/lib/pdf-report";
+import { saveEstimate } from "@/lib/estimates.functions";
+import type { EstimateSnapshot } from "@/lib/estimate-snapshot";
+import { supabase } from "@/integrations/supabase/client";
 import {
   formatCurrency,
   formatNumber,
