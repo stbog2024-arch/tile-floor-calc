@@ -42,7 +42,13 @@ const MODES: { value: CalcMode; label: string }[] = [
 
 const WASTE_OPTIONS = [5, 10, 15, 20];
 
-export function TileCalculator({ hero }: { hero?: ReactNode }) {
+export function TileCalculator({
+  hero,
+  loadProjectId,
+}: {
+  hero?: ReactNode;
+  loadProjectId?: string;
+}) {
   const [projectName, setProjectName] = useState("My tiling project");
   const [mode, setMode] = useState<CalcMode>("floor");
   const [unit, setUnit] = useState<LengthUnit>("m");
@@ -648,6 +654,7 @@ export function TileCalculator({ hero }: { hero?: ReactNode }) {
         walls={walls}
         calculated={calculated}
         onNew={reset}
+        snapshot={snapshot}
       />
     </div>
   );
