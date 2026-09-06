@@ -63,6 +63,7 @@ export function ResultsPanel({
   walls,
   calculated,
   onNew,
+  snapshot,
 }: {
   result: ProjectResult;
   tile: TileSpec;
@@ -75,9 +76,56 @@ export function ResultsPanel({
   walls: Wall[];
   calculated: boolean;
   onNew: () => void;
+  snapshot: EstimateSnapshot;
 }) {
   const [copied, setCopied] = useState<string | null>(null);
   const [pdfState, setPdfState] = useState<"idle" | "working" | "error">("idle");
+  const [signedIn, setSignedIn] = useState(false);
+  const [saveState, setSaveState] = useState<"idle" | "working" | "saved" | "error">("idle");
+  const navigate = useNavigate();
+  const saveFn = useServerFn(saveEstimate);
+
+  useEffect(() => {
+    let active = true;
+    void supabase.auth.getSession().then(({ data }) => {
+      if (active) setSignedIn(!!data.session);
+    });
+    const { data: sub } = supabase.auth.onAuthStateChange((_e, session) => {
+      setSignedIn(!!session);
+    });
+    return () => {
+      active = false;
+      sub.subscription.unsubscribe();
+    };
+  }, []);
+
+  async function saveProject() {
+    if (!signedIn) {
+      void navigate({ to: "/auth" });
+      return;
+    }
+    setSaveState("working");
+    try {
+      await saveFn({
+        data: {
+          projectName,
+          mode,
+          currency,
+          customSymbol,
+          totalArea: result.totalArea,
+          tilesToBuy: result.tilesToBuy,
+          boxesRequired: result.boxesRequired,
+          totalCost: result.totalCost,
+          snapshot,
+        },
+      });
+      setSaveState("saved");
+      setTimeout(() => setSaveState("idle"), 2500);
+    } catch {
+      setSaveState("error");
+      setTimeout(() => setSaveState("idle"), 2500);
+    }
+  }
   const money = (n: number) => formatCurrency(n, currency, customSymbol);
 
   const summaryText = [
