@@ -72,6 +72,7 @@ function SectionTitle({ index, children }: { index: string; children: React.Reac
 }
 
 function Index() {
+  const { project } = Route.useSearch();
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -153,7 +154,7 @@ function Index() {
               </p>
             </div>
 
-            <TileCalculator />
+            <TileCalculator loadProjectId={project} />
           </div>
         </section>
 
