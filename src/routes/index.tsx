@@ -45,6 +45,9 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
+  validateSearch: (search: Record<string, unknown>) => ({
+    project: typeof search['project'] === "string" ? (search['project'] as string) : undefined,
+  }),
   component: Index,
 });
 
@@ -117,6 +120,9 @@ function Index() {
             </a>
             <Link to="/recommended-products" className="hover:text-foreground">
               Recommended
+            </Link>
+            <Link to="/saved-projects" className="hover:text-foreground">
+              Saved
             </Link>
           </nav>
         </div>
