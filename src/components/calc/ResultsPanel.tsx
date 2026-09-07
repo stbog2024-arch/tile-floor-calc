@@ -346,6 +346,30 @@ export function ResultsPanel({
           >
             New estimate
           </button>
+          <button
+            type="button"
+            onClick={saveProject}
+            disabled={saveState === "working"}
+            className="col-span-2 rounded-[8px] bg-primary px-3 py-2.5 font-mono text-[10px] tracking-[0.14em] text-primary-foreground uppercase disabled:opacity-60"
+          >
+            {saveState === "working"
+              ? "Saving…"
+              : saveState === "saved"
+                ? "Saved ✓"
+                : saveState === "error"
+                  ? "Save failed"
+                  : signedIn
+                    ? "Save project"
+                    : "Sign in to save project"}
+          </button>
+          {signedIn ? (
+            <Link
+              to="/saved-projects"
+              className="col-span-2 rounded-[8px] bg-background px-3 py-2.5 text-center font-mono text-[10px] tracking-[0.14em] text-foreground/70 uppercase ring-1 ring-line hover:ring-primary/50"
+            >
+              My saved projects
+            </Link>
+          ) : null}
         </div>
 
         <p className="mt-4 font-mono text-[10px] leading-relaxed text-muted-foreground">
