@@ -45,6 +45,8 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
+  validateSearch: (search: Record<string, unknown>): { project?: string } =>
+    typeof search['project'] === "string" ? { project: search['project'] as string } : {},
   component: Index,
 });
 
@@ -69,6 +71,7 @@ function SectionTitle({ index, children }: { index: string; children: React.Reac
 }
 
 function Index() {
+  const { project } = Route.useSearch();
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -118,6 +121,9 @@ function Index() {
             <Link to="/recommended-products" className="hover:text-foreground">
               Recommended
             </Link>
+            <Link to="/saved-projects" className="hover:text-foreground">
+              Saved
+            </Link>
           </nav>
         </div>
       </header>
@@ -147,7 +153,7 @@ function Index() {
               </p>
             </div>
 
-            <TileCalculator />
+            <TileCalculator {...(project ? { loadProjectId: project } : {})} />
           </div>
         </section>
 
