@@ -1,18 +1,25 @@
+import { useMemo } from "react";
 import { Link } from "@tanstack/react-router";
 import { PRODUCT_CATEGORIES, type Product } from "@/data/products";
 
-function pickFeatured(): { product: Product; category: string }[] {
-  const picks: { product: Product; category: string }[] = [];
-  for (const cat of PRODUCT_CATEGORIES) {
-    for (const product of cat.items.slice(0, 2)) {
-      picks.push({ product, category: cat.name });
-    }
+function shuffle<T>(array: T[]): T[] {
+  const arr = array.slice();
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
   }
-  return picks.slice(0, 12);
+  return arr;
+}
+
+function pickFeatured(): { product: Product; category: string }[] {
+  const all = PRODUCT_CATEGORIES.flatMap((cat) =>
+    cat.items.map((product) => ({ product, category: cat.name }))
+  );
+  return shuffle(all).slice(0, 12);
 }
 
 export function ProductCarousel() {
-  const featured = pickFeatured();
+  const featured = useMemo(() => pickFeatured(), []);
 
   const productCards = (duplicate = false) =>
     featured.map(({ product, category }) => (
