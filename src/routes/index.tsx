@@ -45,9 +45,8 @@ export const Route = createFileRoute("/")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  validateSearch: (search: Record<string, unknown>) => ({
-    project: typeof search['project'] === "string" ? (search['project'] as string) : undefined,
-  }),
+  validateSearch: (search: Record<string, unknown>): { project?: string } =>
+    typeof search['project'] === "string" ? { project: search['project'] as string } : {},
   component: Index,
 });
 
@@ -154,7 +153,7 @@ function Index() {
               </p>
             </div>
 
-            <TileCalculator loadProjectId={project} />
+            <TileCalculator {...(project ? { loadProjectId: project } : {})} />
           </div>
         </section>
 

@@ -1,5 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
+import type { EstimateSnapshot } from "@/lib/estimate-snapshot";
 
 export interface SaveEstimateInput {
   projectName: string;
@@ -10,7 +11,7 @@ export interface SaveEstimateInput {
   tilesToBuy: number;
   boxesRequired: number;
   totalCost: number;
-  snapshot: unknown;
+  snapshot: EstimateSnapshot;
 }
 
 export interface SavedEstimateRow {
@@ -23,7 +24,7 @@ export interface SavedEstimateRow {
   tiles_to_buy: number;
   boxes_required: number;
   total_cost: number;
-  snapshot: unknown;
+  snapshot: EstimateSnapshot;
   created_at: string;
 }
 
