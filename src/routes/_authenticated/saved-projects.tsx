@@ -30,7 +30,7 @@ export const Route = createFileRoute("/_authenticated/saved-projects")({
   component: SavedProjects,
   errorComponent: ({ error }) => (
     <p className="mx-auto max-w-3xl px-4 py-16 font-mono text-[12px] text-destructive">
-      We couldn&apos;t load your saved projects. {error.message}
+      We couldn&apos;t load your saved projects. {error instanceof Error ? error.message : "Please try again."}
     </p>
   ),
   notFoundComponent: () => (
