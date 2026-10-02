@@ -7,7 +7,7 @@ export function BrandLogo() {
       alt="Floortile Calculator"
       width={132}
       height={42}
-      className="h-8 w-auto"
+      className="h-12 w-auto"
     />
   );
 }
