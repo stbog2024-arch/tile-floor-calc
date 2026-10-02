@@ -6,6 +6,7 @@ import { deleteEstimate, listEstimates, type SavedEstimateRow } from "@/lib/esti
 import { isEstimateSnapshot } from "@/lib/estimate-snapshot";
 import { formatCurrency, formatNumber, roomArea, wallArea } from "@/lib/tile-calc";
 import { supabase } from "@/integrations/supabase/client";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export const Route = createFileRoute("/_authenticated/saved-projects")({
   head: () => ({
@@ -67,13 +68,8 @@ function SavedProjects() {
     <div className="min-h-screen bg-background">
       <header className="border-b border-line">
         <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-4">
-          <Link to="/" className="flex items-center gap-2">
-            <span className="grid size-7 place-items-center rounded-[6px] bg-primary font-mono text-[11px] font-700 text-primary-foreground">
-              ▦
-            </span>
-            <span className="font-display text-[15px] font-700 tracking-tight text-foreground">
-              TileCalc
-            </span>
+          <Link to="/" aria-label="Floortile Calculator home">
+            <BrandLogo />
           </Link>
           <nav className="flex items-center gap-4 font-mono text-[10px] tracking-[0.16em] text-muted-foreground uppercase">
             <Link to="/" className="hover:text-foreground">
