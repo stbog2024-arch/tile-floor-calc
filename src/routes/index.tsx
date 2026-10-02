@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { TileCalculator } from "@/components/calc/TileCalculator";
 import { ProductCarousel } from "@/components/ProductCarousel";
+import { BrandLogo } from "@/components/BrandLogo";
 import tilesDark from "@/assets/tiles-dark.jpg";
 
 const TITLE = "Floor Tile Calculator — Tiles, Boxes, Adhesive & Grout";
@@ -100,13 +101,8 @@ function Index() {
 
       <header className="border-b border-line print:hidden">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-          <a href="/" className="flex items-center gap-2">
-            <span className="grid size-7 place-items-center rounded-[6px] bg-primary font-mono text-[11px] font-700 text-primary-foreground">
-              ▦
-            </span>
-            <span className="font-display text-[15px] font-700 tracking-tight text-foreground">
-              TileCalc
-            </span>
+          <a href="/" aria-label="Floortile Calculator home">
+            <BrandLogo />
           </a>
           <nav className="flex items-center gap-4 font-mono text-[10px] tracking-[0.16em] text-muted-foreground uppercase">
             <a href="#how-it-works" className="hover:text-foreground">

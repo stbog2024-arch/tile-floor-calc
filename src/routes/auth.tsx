@@ -2,6 +2,7 @@ import { useState } from "react";
 import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { supabase } from "@/integrations/supabase/client";
 import { lovable } from "@/integrations/lovable/index";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const TITLE = "Sign in — TileCalc Saved Projects";
 const DESCRIPTION =
@@ -85,13 +86,8 @@ function AuthPage() {
     <div className="min-h-screen bg-background">
       <header className="border-b border-line">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-          <Link to="/" className="flex items-center gap-2">
-            <span className="grid size-7 place-items-center rounded-[6px] bg-primary font-mono text-[11px] font-700 text-primary-foreground">
-              ▦
-            </span>
-            <span className="font-display text-[15px] font-700 tracking-tight text-foreground">
-              TileCalc
-            </span>
+          <Link to="/" aria-label="Floortile Calculator home">
+            <BrandLogo />
           </Link>
           <Link
             to="/"
