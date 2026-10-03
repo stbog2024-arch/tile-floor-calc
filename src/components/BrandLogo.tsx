@@ -1,9 +1,7 @@
-import logoAsset from "@/assets/Logo.png.asset.json";
-
 export function BrandLogo() {
   return (
     <img
-      src={logoAsset.url}
+      src="/Logo.png"
       alt="Floortile Calculator"
       width={132}
       height={42}
