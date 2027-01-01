@@ -132,6 +132,15 @@ function RootShell({ children }: { children: ReactNode }) {
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
+  useEffect(() => {
+    if (document.querySelector('script[src="https://n6wxm.com/vignette.min.js"]')) return;
+
+    const script = document.createElement("script");
+    script.dataset["zone"] = "12600274";
+    script.src = "https://n6wxm.com/vignette.min.js";
+    (document.body ?? document.documentElement).appendChild(script);
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
